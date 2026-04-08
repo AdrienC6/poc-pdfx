@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/poc-pdfx/static/css/main.f855e6bc.css",
+    "main.js": "/poc-pdfx/static/js/main.553bd25b.js",
+    "static/js/453.a9de507a.chunk.js": "/poc-pdfx/static/js/453.a9de507a.chunk.js",
+    "index.html": "/poc-pdfx/index.html",
+    "main.f855e6bc.css.map": "/poc-pdfx/static/css/main.f855e6bc.css.map",
+    "main.553bd25b.js.map": "/poc-pdfx/static/js/main.553bd25b.js.map",
+    "453.a9de507a.chunk.js.map": "/poc-pdfx/static/js/453.a9de507a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.553bd25b.js"
+  ]
+}
