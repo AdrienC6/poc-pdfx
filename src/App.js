@@ -1,22 +1,27 @@
-import logo from './logo.svg';
+import { PDFDownloadLink } from '@react-pdf/renderer';
+import { MyDocument } from './components/MyDocument';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+        <h1>PDFx Demo</h1>
+        <p>Download a PDF with a graph, alerts and a card.</p>
+        <PDFDownloadLink
+          document={<MyDocument />}
+          fileName="report.pdf"
+          style={{
+            padding: '12px 24px',
+            background: '#2563eb',
+            color: '#fff',
+            borderRadius: 6,
+            textDecoration: 'none',
+            fontWeight: 600,
+          }}
         >
-          Learn React
-        </a>
+          {({ loading }) => (loading ? 'Preparing PDF...' : 'Download PDF')}
+        </PDFDownloadLink>
       </header>
     </div>
   );
